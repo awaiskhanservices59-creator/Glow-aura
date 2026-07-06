@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://glowaura.example/</loc><priority>1.0</priority></url>
+  <url><loc>https://glowaura.example/shop</loc><priority>0.9</priority></url>
+  <url><loc>https://glowaura.example/product/glowing-face-wash</loc><priority>0.8</priority></url>
+  <url><loc>https://glowaura.example/product/whitening-cream</loc><priority>0.8</priority></url>
+  <url><loc>https://glowaura.example/product/glowing-cream</loc><priority>0.8</priority></url>
+  <url><loc>https://glowaura.example/about</loc><priority>0.6</priority></url>
+  <url><loc>https://glowaura.example/contact</loc><priority>0.6</priority></url>
+</urlset>

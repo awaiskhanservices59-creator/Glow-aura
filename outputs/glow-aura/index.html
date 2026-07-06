@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Glow Aura | Nature's Care, Visible Glow</title>
+  <meta name="description" content="Shop premium organic skincare by Glow Aura: glowing face wash, whitening cream, and glowing cream made with botanical ingredients.">
+  <meta name="theme-color" content="#0E3A66">
+  <meta property="og:title" content="Glow Aura Organic Skincare">
+  <meta property="og:description" content="Nature's Care, Visible Glow. Premium organic skincare for radiant skin.">
+  <meta property="og:image" content="assets/glow-aura-hero.png">
+  <meta property="og:type" content="website">
+  <link rel="preload" href="assets/glow-aura-hero.png" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Glow Aura",
+      "url": "https://glowaura.example/",
+      "logo": "assets/glow-aura-hero.png",
+      "sameAs": ["https://instagram.com/", "https://facebook.com/"]
+    }
+  </script>
+</head>
+<body>
+  <div class="announcement">Get 10% off your first order with code <strong>AURA10</strong></div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="Glow Aura home">
+      <span class="brand-mark">GA</span>
+      <span>Glow Aura</span>
+    </a>
+    <nav class="nav" aria-label="Primary navigation">
+      <a href="#shop">Shop</a>
+      <a href="#bestsellers">Best Sellers</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Open search">⌕</button>
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode">☾</button>
+      <button class="cart-pill" id="cartToggle" aria-label="Open cart">Cart <span id="cartCount">0</span></button>
+      <button class="menu-btn" id="menuToggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <div class="mobile-panel" id="mobilePanel">
+    <a href="#shop">Shop</a>
+    <a href="#bestsellers">Best Sellers</a>
+    <a href="#about">About</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <div class="search-bar" id="searchBar">
+    <input id="searchInput" type="search" placeholder="Search Glow Aura products..." autocomplete="off">
+    <div id="searchResults" class="search-results"></div>
+  </div>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">Organic • Natural • Premium</p>
+        <h1>Nature's Care, Visible Glow</h1>
+        <p class="hero-text">A luxury botanical skincare ritual made for bright, hydrated, healthy-looking skin.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#shop">Shop Now</a>
+          <a class="btn ghost" href="#collection">Explore Collection</a>
+        </div>
+        <div class="trust-row">
+          <span>Dermatologically tested</span>
+          <span>Cruelty free</span>
+          <span>Secure checkout</span>
+        </div>
+      </div>
+      <div class="hero-media" aria-label="Glow Aura skincare products">
+        <img src="assets/glow-aura-hero.png" alt="Glow Aura face wash and creams with green leaves and flowers">
+      </div>
+    </section>
+
+    <section class="category-strip" id="collection" aria-label="Categories">
+      <button data-filter="Face Care">Face Wash</button>
+      <button data-filter="Creams">Creams</button>
+      <button data-filter="Skin Care">Skin Care</button>
+      <button data-filter="Organic Collection">Organic Collection</button>
+      <button data-filter="New Arrivals">New Arrivals</button>
+      <button data-filter="Best Sellers">Best Sellers</button>
+    </section>
+
+    <section class="section product-zone" id="shop">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Shop</p>
+          <h2>Featured Products</h2>
+        </div>
+        <div class="shop-tools">
+          <input id="gridSearch" type="search" placeholder="Search products">
+          <select id="sortSelect" aria-label="Sort products">
+            <option value="popular">Most popular</option>
+            <option value="newest">Newest</option>
+            <option value="rating">Top rated</option>
+            <option value="price-low">Price: low to high</option>
+          </select>
+        </div>
+      </div>
+      <div class="filter-row">
+        <button class="active" data-grid-filter="all">All</button>
+        <button data-grid-filter="Face Care">Face Care</button>
+        <button data-grid-filter="Skin Care">Skin Care</button>
+        <button data-grid-filter="Best Sellers">Best Sellers</button>
+        <button data-grid-filter="New Arrivals">New Arrivals</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="section why">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Why Choose Glow Aura</p>
+          <h2>Clean care, premium results</h2>
+        </div>
+      </div>
+      <div class="benefit-grid">
+        <article><span>✦</span><h3>Organic Ingredients</h3><p>Carefully selected botanicals for everyday skin rituals.</p></article>
+        <article><span>✓</span><h3>Dermatologically Tested</h3><p>Gentle formulas designed for all skin types.</p></article>
+        <article><span>♧</span><h3>Natural Herbal Formula</h3><p>Plant-powered blends that support natural radiance.</p></article>
+        <article><span>♡</span><h3>Cruelty Free</h3><p>Beauty that feels refined, responsible, and kind.</p></article>
+        <article><span>⇢</span><h3>Fast Delivery</h3><p>Freshly packed orders shipped with care.</p></article>
+        <article><span>◎</span><h3>Secure Payments</h3><p>COD, card, Stripe, PayPal, and protected checkout flows.</p></article>
+      </div>
+    </section>
+
+    <section class="section bestseller-band" id="bestsellers">
+      <div>
+        <p class="eyebrow">Best Sellers</p>
+        <h2>Customer-loved essentials</h2>
+        <p>Build a simple three-step glow ritual with cleanser, daily brightening care, and a nourishing cream finish.</p>
+      </div>
+      <div class="mini-products" id="miniProducts"></div>
+    </section>
+
+    <section class="section product-detail" id="detail">
+      <div class="detail-gallery reveal">
+        <img id="detailImage" src="assets/glowing-face-wash.png" alt="Glow Aura Glowing Face Wash">
+        <div class="thumbs">
+          <button class="active" data-view="face-wash">Face Wash</button>
+          <button data-view="whitening-cream">Whitening Cream</button>
+          <button data-view="glowing-cream">Glowing Cream</button>
+        </div>
+      </div>
+      <div class="detail-copy reveal">
+        <p class="eyebrow">Product Details</p>
+        <h2 id="detailTitle">Glow Aura Glowing Face Wash</h2>
+        <div class="rating">★★★★★ <span id="detailRating">4.9 / 5</span></div>
+        <p id="detailDescription">A gentle organic face wash enriched with botanical extracts that removes dirt, excess oil, and impurities while keeping skin hydrated and naturally glowing.</p>
+        <div class="tabs">
+          <button class="active" data-tab="benefits">Benefits</button>
+          <button data-tab="ingredients">Ingredients</button>
+          <button data-tab="directions">Directions</button>
+          <button data-tab="specs">Specs</button>
+        </div>
+        <ul id="tabContent" class="check-list"></ul>
+        <div class="quantity">
+          <button id="qtyMinus">−</button>
+          <span id="qtyValue">1</span>
+          <button id="qtyPlus">+</button>
+        </div>
+        <div class="detail-actions">
+          <button class="btn primary" id="detailAdd">Add to Cart</button>
+          <button class="btn dark">Buy Now</button>
+          <button class="btn ghost">Wishlist</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reviews" id="reviews">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Customer Reviews</p>
+          <h2>Real glow stories</h2>
+        </div>
+      </div>
+      <div class="review-grid">
+        <article><div class="avatar">MA</div><p class="stars">★★★★★</p><h3>Maha A.</h3><p>Verified Buyer</p><blockquote>The face wash feels soft, removes oil, and never leaves my skin tight.</blockquote></article>
+        <article><div class="avatar">SR</div><p class="stars">★★★★★</p><h3>Sara R.</h3><p>Verified Buyer</p><blockquote>The glowing cream gave my skin a fresh finish within a week.</blockquote></article>
+        <article><div class="avatar">NZ</div><p class="stars">★★★★★</p><h3>Nida Z.</h3><p>Verified Buyer</p><blockquote>Premium packaging, gentle texture, and a beautiful natural scent.</blockquote></article>
+      </div>
+    </section>
+
+    <section class="section account-checkout">
+      <div class="checkout-card">
+        <p class="eyebrow">Checkout</p>
+        <h2>Simple, secure ordering</h2>
+        <form class="checkout-form">
+          <input placeholder="Full name" aria-label="Full name">
+          <input placeholder="Email address" aria-label="Email address">
+          <input placeholder="Shipping address" aria-label="Shipping address">
+          <select aria-label="Payment method">
+            <option>Cash on Delivery</option>
+            <option>Stripe</option>
+            <option>PayPal</option>
+            <option>Debit/Credit Card</option>
+          </select>
+          <button class="btn primary" type="button">Place Order</button>
+        </form>
+      </div>
+      <div class="checkout-card">
+        <p class="eyebrow">Account</p>
+        <h2>Your Glow Aura dashboard</h2>
+        <div class="account-links">
+          <button>Login</button><button>Register</button><button>Orders</button><button>Wishlist</button><button>Addresses</button><button>Profile</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div>
+        <p class="eyebrow">About Us</p>
+        <h2>Botanical skincare with a premium promise</h2>
+      </div>
+      <p>Glow Aura is dedicated to providing premium organic skincare solutions using carefully selected botanical ingredients. Our mission is to help people achieve naturally healthy, radiant skin through safe, effective, and cruelty-free products.</p>
+    </section>
+
+    <section class="newsletter">
+      <div>
+        <p class="eyebrow">Newsletter</p>
+        <h2>Get 10% OFF on your first order</h2>
+      </div>
+      <form id="newsletterForm">
+        <input type="email" placeholder="Enter your email" aria-label="Email address" required>
+        <button class="btn primary">Subscribe</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div>
+      <h3>Glow Aura</h3>
+      <p>Nature's Care, Visible Glow.</p>
+      <div class="socials"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></div>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <a href="#about">About Us</a><a href="#shop">Shop</a><a href="#contact">Contact</a><a href="#faq">FAQs</a>
+    </div>
+    <div>
+      <h4>Policies</h4>
+      <a href="#">Privacy Policy</a><a href="#">Terms</a><a href="#">Refund Policy</a><a href="#">Shipping Policy</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>Phone: +92 300 0000000</p>
+      <p>WhatsApp: +92 300 0000000</p>
+      <p>Email: hello@glowaura.example</p>
+      <p>Hours: Mon-Sat, 10am-7pm</p>
+    </div>
+    <p class="copyright">© 2026 Glow Aura. All rights reserved.</p>
+  </footer>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+    <div class="drawer-head">
+      <h2>Your Cart</h2>
+      <button id="cartClose" aria-label="Close cart">×</button>
+    </div>
+    <div id="cartItems"></div>
+    <label class="coupon">Coupon Code <input id="couponInput" placeholder="AURA10"></label>
+    <div class="totals">
+      <p><span>Subtotal</span><strong id="subtotal">$0.00</strong></p>
+      <p><span>Shipping</span><strong>$5.00</strong></p>
+      <p><span>Tax</span><strong id="tax">$0.00</strong></p>
+      <p class="grand"><span>Grand Total</span><strong id="grandTotal">$0.00</strong></p>
+    </div>
+    <button class="btn primary wide">Checkout</button>
+    <a class="continue" href="#shop">Continue Shopping</a>
+  </aside>
+
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+  <a class="whatsapp" href="https://wa.me/923000000000" aria-label="Chat on WhatsApp">WhatsApp</a>
+  <button class="live-chat" id="liveChat">Live Chat</button>
+  <div class="cookie" id="cookieBox"><span>We use cookies to improve your shopping experience.</span><button id="cookieAccept">Accept</button></div>
+  <div class="popup hide" id="newsletterPopup"><button id="popupClose">×</button><h2>Glow starts here</h2><p>Subscribe and receive 10% off your first order.</p><button class="btn primary">Claim Offer</button></div>
+  <script src="app.js"></script>
+</body>
+</html>
